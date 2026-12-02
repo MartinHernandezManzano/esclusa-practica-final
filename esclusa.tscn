@@ -150,7 +150,7 @@ polygon = PackedVector2Array(-10, -48, 10, -48, 10, 48, -10, 48)
 [node name="Sensor" type="Area2D" parent="." unique_id=1410757941]
 position = Vector2(526, 300)
 collision_layer = 0
-collision_mask = 2
+collision_mask = 6
 
 [node name="Forma" type="CollisionShape2D" parent="Sensor" unique_id=2068656449]
 shape = SubResource("Sensor")
@@ -293,4 +293,5 @@ theme_override_font_sizes/font_size = 18
 text = "La puerta está cerrada."
 
 [connection signal="body_entered" from="Sensor" to="." method="_on_sensor_body_entered"]
+[connection signal="body_exited" from="Sensor" to="." method="_on_sensor_body_exited"]
 [connection signal="body_entered" from="Salida" to="." method="_on_salida_body_entered"]
