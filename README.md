@@ -44,4 +44,4 @@ Hay cinco baterías por el mapa y hacen falta tres. La puerta ya no se queda abi
 
 ## Prueba con un compañero
 
-_(rellenar: qué hizo al descubrir la regla)_
+mi compañer me puso gesto de aprobación al ver como el jugador estallaba en sangre
