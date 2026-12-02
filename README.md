@@ -35,7 +35,7 @@ Si la puerta ya se abrió, volver a pisar la zona no hace nada y el contador se 
 | El jugador sale de la zona y vuelve a entrar | La puerta sigue abierta. Contador a 1. | _(rellenar al probar)_ |
 | Partida completa hasta la salida | «Entrega completada» | _(rellenar al probar)_ |
 
-## Mi regla: tres baterías de cinco
+## La regla: tres baterías de cinco
 
 He repartido cinco baterías por el mapa (A–E, una de ellas al otro lado de la puerta) y la puerta solo se abre si pisas el sensor con al menos tres; la salida también pide tres. Ahora el jugador tiene que explorar y recoger tres baterías antes de ir al sensor. Se prueba en el sensor azul, antes y después de coger la tercera.
 
